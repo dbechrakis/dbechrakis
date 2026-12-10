@@ -1,4 +1,4 @@
-# Dimitris Bechrakis
+![Dimitris Bechrakis, Business Analytics & Pricing](assets/profile-banner.png)
 
 ### Business Analyst: I turn a commercial question into a tested decision, with pricing, experimentation and honest limits
 
