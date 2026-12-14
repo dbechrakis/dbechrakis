@@ -1,71 +1,47 @@
 ![Dimitris Bechrakis, Business Analytics & Pricing](assets/profile-banner.png)
 
-### Business Analyst: I turn a commercial question into a tested decision, with pricing, experimentation and honest limits
+### Business Analyst · pricing, experimentation and machine learning in production
 
-Statistics graduate · MSc Data Science in progress · Athens, Greece · [LinkedIn](https://www.linkedin.com/in/dimitrisbechrakis/) · [Email](mailto:bechrakisd@gmail.com)
+Business Analyst in Sales Ancillary at **Etraveli Group** · BSc Statistics (AUEB) · MSc Data Science in progress (ACG) · Athens · [LinkedIn](https://www.linkedin.com/in/dimitrisbechrakis/) · [Email](mailto:bechrakisd@gmail.com)
 
-I work as a Business Analyst in **Sales Ancillary at Etraveli Group**. I turn metric changes into testable business questions, build reproducible data and ML workflows, and ship them as tested services, not just notebooks.
+I take a commercial question, answer it with data, and ship the answer as a tested service, not a notebook. Each featured project runs live and reports what did not work next to what did.
 
-**What changed? Which segment explains it? What should we do next?**
+## Featured projects
 
-## Flagship: Missed-Connection Protection Pricing
+### ✈️ [Missed-Connection Protection Pricing](https://github.com/dbechrakis/missed-connection-pricing)
 
-[![Missed-connection pricing demo: chance of a miss, claim cost, price and the offer decision for a connection](https://raw.githubusercontent.com/dbechrakis/missed-connection-pricing/main/docs/portfolio-overview.jpg)](https://dbechrakis.github.io/missed-connection-pricing/)
+[![Demo: chance of a missed connection, claim cost, price and the offer decision](https://raw.githubusercontent.com/dbechrakis/missed-connection-pricing/main/docs/portfolio-overview.jpg)](https://dbechrakis.github.io/missed-connection-pricing/)
 
-**[Missed-Connection Protection Pricing](https://github.com/dbechrakis/missed-connection-pricing)** · [Live demo](https://dbechrakis.github.io/missed-connection-pricing/) · [Live API](https://missed-connection-api.orangepond-baf85580.germanywestcentral.azurecontainerapps.io/docs) · [Decision memo](https://github.com/dbechrakis/missed-connection-pricing/blob/main/docs/decision-memo.md) · [Validation](https://github.com/dbechrakis/missed-connection-pricing/blob/main/VALIDATION.md) · [Pre-registration](https://github.com/dbechrakis/missed-connection-pricing/blob/main/PREREGISTRATION_2026H2_V3.md)
+**What should a travel agency charge to protect a flight connection, and when should it refuse to sell?** Prices built from 8.1 million real US flights were tested on 37.1 million connections the model had never seen: for every 100 the agency planned to pay out in claims, it paid 93. Every test was written down before its data existed, and the failures are published too.
 
-Should an online travel agency sell protection against missed flight connections, at what price, and where should it refuse? Built from public US data only (BTS on-time and delay causes, DB1B tickets, GSA hotel rates) for five hubs.
+[Live demo](https://dbechrakis.github.io/missed-connection-pricing/) · [Live API](https://missed-connection-api.orangepond-baf85580.germanywestcentral.azurecontainerapps.io/docs) · [Decision memo](https://github.com/dbechrakis/missed-connection-pricing/blob/main/docs/decision-memo.md)
 
-- **The first test.** Prices fixed before the test ran a **60.5% loss ratio against a 65% target** on **37.1M connections** the model had never seen. One flat price would have run **117%** if risky connections buy more. An audit of my own assumptions then re-scoped the product to the hotel nights airlines do not pay for, **40.6% to 72.5%** of misses.
-- **What did not hold up, reported as results.** As it would be sold, the cover ran a **75% loss ratio over 26 backtest months against 65%**. Self-transfer prices came out **16% too low** (1.16 against a 0.85 to 1.15 band). Six earlier years, **44 months of 2019 to 2023**, were pre-registered and read once. The price ran **0.96** of expected claims and **five of eight expectations failed**. The cover as sold ran **60.6%** under the pre-registered fit and **68% to 71%** under three other ways of fitting the model, so I do not claim the better figure.
-- **The habit.** Every test is pre-registered and tagged before its data exists, read once, and reported in the same commit whether it passes or fails. A calendar pattern found afterwards (claims **27% above expected in June and July**) is frozen and pre-registered for March to August 2027. The next sealed read is September to November 2026.
+### 🏨 [Hotel Cancellation Risk](https://github.com/dbechrakis/hotel-booking-cancellation-ml)
 
-## Featured work
+[![Hotel app scoring a booking](https://raw.githubusercontent.com/dbechrakis/hotel-booking-cancellation-ml/main/docs/live-app-scoring.jpg)](https://dbechrakis-hotel-cancellation.streamlit.app/)
 
-*Superstore and Uplift demos open instantly (GitHub Pages). The Hotel and Steam apps run on free Streamlit hosting and can take about a minute to wake up if idle.*
+**Which bookings should a hotel call before they cancel?** The review list catches 66% of cancellations on bookings the model never saw. Calibrated probabilities turn a score into a staffing plan. A drift monitor would have caught the model slipping months before the outcomes did.
 
-| Commercial analytics | Experimentation & causal inference |
+[Live app](https://dbechrakis-hotel-cancellation.streamlit.app/) · [Live API](https://hotel-cancellation-api.orangepond-baf85580.germanywestcentral.azurecontainerapps.io/docs) · [Business analysis case](https://github.com/dbechrakis/hotel-booking-cancellation-ml/blob/main/docs/business-analysis-case.md)
+
+### ⛽ [Greek Fuel Price & Margin Monitor](https://github.com/dbechrakis/greek-fuel-price-monitor)
+
+[![Unleaded 95 in every Greek prefecture, with the 7-day forecast](https://raw.githubusercontent.com/dbechrakis/greek-fuel-price-monitor/main/docs/fuel-overview.png)](https://dbechrakis.github.io/greek-fuel-price-monitor/)
+
+**Where in Greece do fuel retailers keep margins high?** Daily pump prices for every prefecture, rebuilt from the Ministry's PDF bulletins back to 2017 and refreshed every day. It flags six prefecture and fuel pairs with persistently high margins and forecasts prices a week ahead.
+
+[Monitoring page](https://dbechrakis.github.io/greek-fuel-price-monitor/) · [Live API](https://fuel-forecast-api.orangepond-baf85580.germanywestcentral.azurecontainerapps.io/health)
+
+## More work
+
+| Project | In one line |
 |---|---|
-| [![Superstore profitability explorer](https://raw.githubusercontent.com/dbechrakis/superstore-shipping-region-analysis/main/docs/portfolio-overview.jpg)](https://dbechrakis.github.io/superstore-shipping-region-analysis/) **[Superstore Profitability Explorer](https://github.com/dbechrakis/superstore-shipping-region-analysis)** · [Live demo](https://dbechrakis.github.io/superstore-shipping-region-analysis/) · [Method](https://github.com/dbechrakis/superstore-shipping-region-analysis/blob/main/docs/margin-driver-method.md) · [SQL case](https://github.com/dbechrakis/superstore-shipping-region-analysis/blob/main/sql/README.md) | [![Uplift Analyzer: effect estimates, randomization checks and targeting value](https://raw.githubusercontent.com/dbechrakis/uplift-analyzer/main/docs/portfolio-overview.jpg)](https://dbechrakis.github.io/uplift-analyzer/) **[Uplift Analyzer](https://github.com/dbechrakis/uplift-analyzer)** · [Live explorer](https://dbechrakis.github.io/uplift-analyzer/) · [Case study](https://github.com/dbechrakis/uplift-analyzer/blob/main/docs/case-study-imperfect-randomization.md) · [Validation record](https://github.com/dbechrakis/uplift-analyzer/blob/main/VALIDATION.md) |
-| *MSc team project (3 people). I added the SQL case, Python companion, margin decomposition and explorer.*<br>On Tableau's demonstration dataset, Central trails West by **7.02 percentage points** of margin. An exact decomposition identifies a **−7.75 pp within-product margin** component. Product mix partly offsets the gap. The dataset's profit is nearly a function of discount, so this is a worked method, not a business finding. | Incrementality on the **13.98M-user Criteo randomized-test file**. The raw effect on visits is **+1.03 pp** and **+0.77 pp** after covariate adjustment, because assignment is slightly predictable from the features. A local LLM answers through validated tools. It is not asked to compute, and a check flags the numbers it writes anyway (17 of 61 evaluation answers), which I report rather than hide. |
+| [Uplift Analyzer](https://github.com/dbechrakis/uplift-analyzer) | Did the ad cause the visits? Incrementality on 13.98M users, with an LLM that explains but never computes |
+| [AAPL Forecasting](https://github.com/dbechrakis/aapl-forecasting-backtest) | No model beats the random walk on returns, but the size of the next move is forecastable |
+| [Superstore Profitability](https://github.com/dbechrakis/superstore-shipping-region-analysis) | Why one region earns half the margin of another, in SQL, Python and Power BI |
+| [Steam Review Intelligence](https://github.com/dbechrakis/steam-reviews-nlp-rag) | Semantic search and cited answers over 41,170 player reviews |
+| [whatchanged](https://github.com/dbechrakis/whatchanged) | A Python package that says which segment explains a change in a metric |
 
-| Decision ML | Applied AI |
-|---|---|
-| [![Hotel cancellation decision app](https://raw.githubusercontent.com/dbechrakis/hotel-booking-cancellation-ml/main/docs/live-app-scoring.jpg)](https://dbechrakis-hotel-cancellation.streamlit.app/) **[Hotel Cancellation Decision System](https://github.com/dbechrakis/hotel-booking-cancellation-ml)** · [Live demo](https://dbechrakis-hotel-cancellation.streamlit.app/) · [Live API](https://hotel-cancellation-api.orangepond-baf85580.germanywestcentral.azurecontainerapps.io/docs) · [BA case](https://github.com/dbechrakis/hotel-booking-cancellation-ml/blob/main/docs/business-analysis-case.md) · [Validation](https://github.com/dbechrakis/hotel-booking-cancellation-ml/blob/main/VALIDATION.md) | [![Steam review explorer](https://raw.githubusercontent.com/dbechrakis/steam-reviews-nlp-rag/main/outputs/figures/live_app_gpt_oss.png)](https://dbechrakis-steam-explorer.streamlit.app/) **[Steam Review Intelligence](https://github.com/dbechrakis/steam-reviews-nlp-rag)** · [Live demo](https://dbechrakis-steam-explorer.streamlit.app/) · [Architecture](https://github.com/dbechrakis/steam-reviews-nlp-rag/blob/main/docs/architecture.md) · [Retrieval benchmark](https://github.com/dbechrakis/steam-reviews-nlp-rag/blob/main/evaluation/README.md) |
-| A chronological holdout of **23,989 later bookings**, served as a **FastAPI + Docker** scoring service with an MLflow registry and **drift monitoring**. **Isotonic calibration** brings probability calibration error to 0.025. The guest's country, which probably carries the outcome, was removed from the deployed model, and the lower scores are the ones reported. | *MSc team project. I own notebooks 03 to 05 (embeddings, DistilBERT, two-stage retrieval); the API, CI gate and evaluation are my portfolio edition.*<br>Semantic retrieval and reranking over **41,170 reviews / 241 games**, served as a **Dockerised retrieval API**. A CI gate reruns an 80-question benchmark with the real models and blocks regressions. A claim-level check judged **88.5%** of 399 answer sentences supported, found **40%** carry no citation, and is [cross-checked by a second model, not yet by a person](https://github.com/dbechrakis/steam-reviews-nlp-rag/blob/main/evaluation/README.md#answer-evaluation-results-2026-10-30). |
+## Toolkit
 
-### More work
-
-- **[Greek Fuel Price & Margin Monitor](https://github.com/dbechrakis/greek-fuel-price-monitor)** · [Monitoring page](https://dbechrakis.github.io/greek-fuel-price-monitor/) · [Live API](https://fuel-forecast-api.orangepond-baf85580.germanywestcentral.azurecontainerapps.io/health). Greece's daily pump-price PDFs turned into clean data back to 2017, loaded daily into Databricks, with 1 to 7 day forecasts served from Azure. It flags 6 prefecture and fuel pairs with persistently high margins, finds no rise-fall asymmetry outside crisis windows, and reports that its model does not beat naive.
-- **[AAPL Forecasting Backtest](https://github.com/dbechrakis/aapl-forecasting-backtest)** · [Results](https://github.com/dbechrakis/aapl-forecasting-backtest#results). A rolling-origin backtest over **2,705 daily origins** with leakage tests and Diebold-Mariano tests. No model significantly beats the random walk. **GARCH-conformal** intervals have the best interval score at 80%, and plain GARCH at 95%. The same test on **20 large stocks** agrees: no model beats the random walk on any of them after correction, and only the conformal one-day intervals keep their coverage on every ticker.
-- **[N-BEATS on M4 Hourly, Weekly and Daily](https://github.com/dbechrakis/m4-nbeats-forecasting)** · [Results](https://github.com/dbechrakis/m4-nbeats-forecasting#results). N-BEATS in **PyTorch**, scored with the official OWA. Against all eight M4 statistical benchmarks it beats the best by **30% on Hourly** and **15% on Weekly**, and on Daily the Comb benchmark beats it.
-- **[Movie Analytics Pipeline](https://github.com/dbechrakis/movie-analytics-data-pipeline)** · [Sampling comparison](https://github.com/dbechrakis/movie-analytics-data-pipeline#the-finding). TMDB API → PostgreSQL → tested dbt models → Streamlit. Picking films by revenue inflates ROI. Switching to the most-voted films of each year cut the median ROI from **5.79 to 3.25** on a live run, with **13 of 13 dbt tests** passing. One dated run, stated limits.
-- **[World Bank Indicators](https://github.com/dbechrakis/world-bank-indicators-analysis)** · [Key findings](https://github.com/dbechrakis/world-bank-indicators-analysis#key-findings). Only 32 of 203 countries produce nuclear power, and economy size predicts which ones (AUC 0.91). A test of whether NMF and PARAFAC find real structure says it is real but weak: rank-2 NMF beats every shuffled copy by about 4%, and a country's own average predicts held-out cells better.
-
-- **[AI Match Analyst](https://github.com/dbechrakis/match-analyst)**. Football tactical reports where code computes every number, a local LLM only explains them, a grounding check rejects unsupported claims and a person approves before export. 51 of 51 stored reports pass the check.
-
-**Tools:** [whatchanged](https://github.com/dbechrakis/whatchanged), a Python package that says which segment explains a metric change and publishes where it fails · [ab-test-auditor](https://github.com/dbechrakis/ab-test-auditor), an agent skill that checks an A/B test before anyone reads the lift.
-
-## How each project is served and checked
-
-| Project | Serving pattern | Automated checks |
-|---|---|---|
-| Missed-connection pricing | The recommended gap cover and the original cover, each from one price table, behind a static demo, a CLI and a FastAPI service in a read-only, non-root Docker image. A [live API](https://missed-connection-api.orangepond-baf85580.germanywestcentral.azurecontainerapps.io/docs) on Azure Container Apps runs the frozen model's `predict_proba` per request, scale to zero, image on ghcr.io. A `v*` tag takes the `@champion` model from an MLflow registry on Databricks, checks its hash against the frozen file and deploys through OIDC. A monthly monitoring report (`mcp.monitor`) runs by hand, not on a schedule | Every push: the full test suite incl. leakage guards, 750 table quotes and the live model's quotes from the container must equal the code's, frozen models must predict as frozen, pip-audit. Every release: live smoke test of the model hash and registry version. Weekly: watches BTS for the pre-registered months |
-| Hotel cancellation | [Live REST API](https://hotel-cancellation-api.orangepond-baf85580.germanywestcentral.azurecontainerapps.io/docs) (FastAPI, Docker) on Azure Container Apps, scale to zero, image on ghcr.io, deployed through OIDC. MLflow registry, calibrated probabilities, score logging and PSI drift monitoring | Every push: image built, container queried, API score must equal artifact score. Every deploy: live smoke test of the model hash, a sample score, the `country` rejection and `/monitoring` |
-| Steam reviews | Retrieval API in Docker with the models baked in and offline at runtime | On retrieval changes and weekly: 80-question benchmark regression gate, container queried end to end |
-| AAPL forecasting | Scheduled batch forecast (GitHub Actions) with a public track record | Every push: look-ahead tests (changing future prices cannot change any past forecast) |
-| Movie analytics | API → PostgreSQL → dbt → dashboard pipeline, monthly snapshot refresh | 13 dbt data tests on each pipeline run. Unit tests and an end-to-end synthetic pipeline job on every push |
-| Uplift Analyzer | Static explorer on GitHub Pages plus a hardened Docker stack (nginx, Streamlit, local llama.cpp) | Every push: tests, pip-audit, Trivy image scan, compose smoke test. Weekly: 61-question LLM regression gate |
-
-These projects started from different problems. Superstore and Steam originated in academic teams. The repositories record contribution and validation limits. Historical model scores and scenarios are not claims of commercial impact.
-
-## How I build
-
-- **Analyse:** SQL, Python and pandas, Excel, Power BI and DAX, Qlik Sense and Looker at work. See the [Superstore SQL case](https://github.com/dbechrakis/superstore-shipping-region-analysis/blob/main/sql/README.md).
-- **Test:** pre-registered validation, uplift modeling and instrumental variables in [Uplift Analyzer](https://github.com/dbechrakis/uplift-analyzer), forecast backtests with leakage tests in [AAPL](https://github.com/dbechrakis/aapl-forecasting-backtest).
-- **Model:** gradient boosting, calibration and NLP retrieval in [Hotel](https://github.com/dbechrakis/hotel-booking-cancellation-ml) and [Steam](https://github.com/dbechrakis/steam-reviews-nlp-rag), PyTorch in [N-BEATS](https://github.com/dbechrakis/m4-nbeats-forecasting).
-- **Ship:** FastAPI, Docker, MLflow and GitHub Actions gates, dbt and PostgreSQL in the [movie pipeline](https://github.com/dbechrakis/movie-analytics-data-pipeline).
-
-I care about the population behind each KPI, reproducible calculations, honest validation (including the results where the fancy model loses), and the limits of observational evidence.
-
-[Connect on LinkedIn](https://www.linkedin.com/in/dimitrisbechrakis/)
+**Analysis:** SQL, Python, pandas, Excel, Power BI, Qlik Sense, Looker · **Statistics & ML:** experiment design, causal inference, forecasting, scikit-learn, PyTorch · **Production:** FastAPI, Docker, Azure, Databricks, MLflow, GitHub Actions, dbt
