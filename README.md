@@ -12,7 +12,7 @@ I take a commercial question, answer it with data, and ship the answer as a test
 
 [![Demo: chance of a missed connection, claim cost, price and the offer decision](https://raw.githubusercontent.com/dbechrakis/missed-connection-pricing/main/docs/portfolio-overview.jpg)](https://dbechrakis.github.io/missed-connection-pricing/)
 
-**What should a travel agency charge to protect a flight connection, and when should it refuse to sell?** Prices built from 8.1 million real US flights were tested on 37.1 million connections the model had never seen: for every 100 the agency planned to pay out in claims, it paid 93. Every test was written down before its data existed, and the failures are published too.
+**What should a travel agency charge to protect a flight connection, and when should it refuse to sell?** Prices built from 8.1 million real US flights were tested on 37.1 million connections the model had never seen: for every 100 the agency planned to pay out in claims, it paid 93. Every prediction and its pass rule were written down before the result was read, and the failures are published too.
 
 [Live demo](https://dbechrakis.github.io/missed-connection-pricing/) · [Live API](https://missed-connection-api.orangepond-baf85580.germanywestcentral.azurecontainerapps.io/docs) · [Decision memo](https://github.com/dbechrakis/missed-connection-pricing/blob/main/docs/decision-memo.md)
 
@@ -20,15 +20,15 @@ I take a commercial question, answer it with data, and ship the answer as a test
 
 [![Hotel app scoring a booking](https://raw.githubusercontent.com/dbechrakis/hotel-booking-cancellation-ml/main/docs/live-app-scoring.jpg)](https://dbechrakis-hotel-cancellation.streamlit.app/)
 
-**Which bookings should a hotel call before they cancel?** The review list catches 66% of cancellations on bookings the model never saw. Calibrated probabilities turn a score into a staffing plan. A drift monitor would have caught the model slipping months before the outcomes did.
+**Which bookings should a hotel call before they cancel?** The review list catches 66% of cancellations on bookings the model never saw. Calibrated probabilities turn a score into a staffing plan. In a replay, the drift monitor raised its alarm months before the outcomes showed the lower recall, and the write-up says how much of that drift is only the dataset ending.
 
-[Live app](https://dbechrakis-hotel-cancellation.streamlit.app/) · [Live API](https://hotel-cancellation-api.orangepond-baf85580.germanywestcentral.azurecontainerapps.io/docs) · [Business analysis case](https://github.com/dbechrakis/hotel-booking-cancellation-ml/blob/main/docs/business-analysis-case.md)
+[Live app](https://dbechrakis-hotel-cancellation.streamlit.app/) (may need a minute to wake up) · [Live API](https://hotel-cancellation-api.orangepond-baf85580.germanywestcentral.azurecontainerapps.io/docs) · [Business analysis case](https://github.com/dbechrakis/hotel-booking-cancellation-ml/blob/main/docs/business-analysis-case.md)
 
 ### ⛽ [Greek Fuel Price & Margin Monitor](https://github.com/dbechrakis/greek-fuel-price-monitor)
 
 [![Unleaded 95 in every Greek prefecture, with the 7-day forecast](https://raw.githubusercontent.com/dbechrakis/greek-fuel-price-monitor/main/docs/fuel-overview.png)](https://dbechrakis.github.io/greek-fuel-price-monitor/)
 
-**Where in Greece do fuel retailers keep margins high?** Daily pump prices for every prefecture, rebuilt from the Ministry's PDF bulletins back to 2017 and refreshed every day. It flags six prefecture and fuel pairs with persistently high margins and forecasts prices a week ahead.
+**Where in Greece do fuel retailers keep margins high?** Daily pump prices for every prefecture, rebuilt from the Ministry's PDF bulletins back to 2017, with a daily job that loads the new ones. It flags six prefecture and fuel pairs with persistently high margins and forecasts prices a week ahead.
 
 [Monitoring page](https://dbechrakis.github.io/greek-fuel-price-monitor/) · [Live API](https://fuel-forecast-api.orangepond-baf85580.germanywestcentral.azurecontainerapps.io/health)
 
