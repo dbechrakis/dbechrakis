@@ -18,19 +18,19 @@ I take a commercial question, answer it with data, and ship the answer as a test
 
 ### 🏨 [Hotel Cancellation Risk](https://github.com/dbechrakis/hotel-booking-cancellation-ml)
 
-[![Hotel app scoring a booking](https://raw.githubusercontent.com/dbechrakis/hotel-booking-cancellation-ml/main/docs/live-app-scoring.jpg)](https://dbechrakis-hotel-cancellation.streamlit.app/)
+[![Demo page scoring a booking: 37% chance of cancelling, 7 of 20 doors lit](https://raw.githubusercontent.com/dbechrakis/hotel-booking-cancellation-ml/main/site/preview.png)](https://dbechrakis.github.io/hotel-booking-cancellation-ml/)
 
 **Which bookings should a hotel call before they cancel?** The review list catches 66% of cancellations on bookings the model never saw. Calibrated probabilities turn a score into a staffing plan. In a replay, the drift monitor raised its alarm months before the outcomes showed the lower recall, and the write-up says how much of that drift is only the dataset ending.
 
-[Live app](https://dbechrakis-hotel-cancellation.streamlit.app/) (may need a minute to wake up) · [Live API](https://hotel-cancellation-api.orangepond-baf85580.germanywestcentral.azurecontainerapps.io/docs) · [Business analysis case](https://github.com/dbechrakis/hotel-booking-cancellation-ml/blob/main/docs/business-analysis-case.md)
+[Try it](https://dbechrakis.github.io/hotel-booking-cancellation-ml/) · [Full app](https://dbechrakis-hotel-cancellation.streamlit.app/) (may need a minute to wake up) · [Live API](https://hotel-cancellation-api.orangepond-baf85580.germanywestcentral.azurecontainerapps.io/docs) · [Business analysis case](https://github.com/dbechrakis/hotel-booking-cancellation-ml/blob/main/docs/business-analysis-case.md)
 
 ### ⛽ [Greek Fuel Price & Margin Monitor](https://github.com/dbechrakis/greek-fuel-price-monitor)
 
-[![Unleaded 95 in every Greek prefecture, with the 7-day forecast](https://raw.githubusercontent.com/dbechrakis/greek-fuel-price-monitor/main/docs/fuel-overview.png)](https://dbechrakis.github.io/greek-fuel-price-monitor/)
+[![Map of the 51 Greek prefectures coloured by the price of unleaded 95](https://raw.githubusercontent.com/dbechrakis/greek-fuel-price-monitor/main/docs/fuel-page.png)](https://dbechrakis.github.io/greek-fuel-price-monitor/)
 
 **Where in Greece do fuel retailers keep margins high?** Daily pump prices for every prefecture, rebuilt from the Ministry's PDF bulletins back to 2017, with a daily job that loads the new ones. It flags six prefecture and fuel pairs with persistently high margins and forecasts prices a week ahead.
 
-[Monitoring page](https://dbechrakis.github.io/greek-fuel-price-monitor/) · [Live API](https://fuel-forecast-api.orangepond-baf85580.germanywestcentral.azurecontainerapps.io/health)
+[Price map](https://dbechrakis.github.io/greek-fuel-price-monitor/) · [Live API](https://fuel-forecast-api.orangepond-baf85580.germanywestcentral.azurecontainerapps.io/health)
 
 ## More work
 
