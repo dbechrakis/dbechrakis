@@ -43,6 +43,10 @@ I take a commercial question, answer it with data, and ship the answer as a test
 | [Superstore Profitability](https://github.com/dbechrakis/superstore-shipping-region-analysis) | Why one region earns half the margin of another, in SQL, Python and Power BI |
 | [Steam Review Intelligence](https://github.com/dbechrakis/steam-reviews-nlp-rag) | Semantic search and cited answers over 41,170 player reviews |
 | [whatchanged](https://github.com/dbechrakis/whatchanged) | A Python package that says which segment explains a change in a metric |
+| [A/B Test Auditor](https://github.com/dbechrakis/ab-test-auditor) | A skill for AI agents that checks an A/B test before anyone reads its result |
+| [AI Match Analyst](https://github.com/dbechrakis/match-analyst) | Football reports written by a local language model, with every number checked by code |
+| [Movie Analytics Pipeline](https://github.com/dbechrakis/movie-analytics-data-pipeline) | Picking films by revenue makes the typical return look 78% better. TMDB API, PostgreSQL and tested dbt models |
+| [N-BEATS on M4](https://github.com/dbechrakis/m4-nbeats-forecasting) | When deep learning beats classic forecasting, on 5,000 series, with 95% prediction intervals |
 
 ## Toolkit
 
