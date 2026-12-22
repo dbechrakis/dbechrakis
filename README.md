@@ -6,6 +6,8 @@ Business Analyst in Sales Ancillary at **Etraveli Group** · BSc Statistics (AUE
 
 I take a commercial question, answer it with data, and ship the answer as a tested service, not a notebook. Each featured project runs live and reports what did not work next to what did.
 
+**How I use AI:** the ideas are mine. I am not a programmer, so AI helps me a lot with the implementation and the code.
+
 ## Featured projects
 
 ### ✈️ [Missed-Connection Protection Pricing](https://github.com/dbechrakis/missed-connection-pricing)
