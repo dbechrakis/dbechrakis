@@ -44,10 +44,10 @@ I take a commercial question, answer it with data, and ship the answer as a test
 | [Steam Review Intelligence](https://github.com/dbechrakis/steam-reviews-nlp-rag) | Semantic search and cited answers over 41,170 player reviews |
 | [whatchanged](https://github.com/dbechrakis/whatchanged) | A Python package that says which segment explains a change in a metric |
 | [A/B Test Auditor](https://github.com/dbechrakis/ab-test-auditor) | A skill for AI agents that checks an A/B test before anyone reads its result |
-| [AI Match Analyst](https://github.com/dbechrakis/match-analyst) | Football reports written by a local language model, with every number checked by code |
-| [Movie Analytics Pipeline](https://github.com/dbechrakis/movie-analytics-data-pipeline) | Picking films by revenue makes the typical return look 78% better. TMDB API, PostgreSQL and tested dbt models |
+| [AI Match Analyst](https://github.com/dbechrakis/match-analyst) | Football reports written by a local language model, with every number checked by code. [Try the check](https://dbechrakis.github.io/match-analyst/) |
+| [Movie Analytics Pipeline](https://github.com/dbechrakis/movie-analytics-data-pipeline) | Picking films by revenue makes the typical return look 78% better. TMDB API, PostgreSQL and tested dbt models. [See the gap](https://dbechrakis.github.io/movie-analytics-data-pipeline/) |
 | [N-BEATS on M4](https://github.com/dbechrakis/m4-nbeats-forecasting) | When deep learning beats classic forecasting, on 5,000 series, with 95% prediction intervals |
 
 ## Toolkit
 
-**Analysis:** SQL, Python, pandas, Excel, Power BI, Qlik Sense, Looker · **Statistics & ML:** experiment design, causal inference, forecasting, scikit-learn, PyTorch · **Production:** FastAPI, Docker, Azure, Databricks, MLflow, GitHub Actions, dbt
+**Analysis:** SQL, Python, pandas, Power BI · **At work:** Qlik Sense, Looker, Excel · **Statistics & ML:** experiment design, causal inference, forecasting, scikit-learn, PyTorch · **Production:** FastAPI, Docker, Azure, Databricks, MLflow, GitHub Actions, dbt
