@@ -47,7 +47,7 @@ I take a commercial question, answer it with data, and ship the answer as a test
 | [AI Match Analyst](https://github.com/dbechrakis/match-analyst) | Football reports written by a local language model, with every number checked by code. [Try the check](https://dbechrakis.github.io/match-analyst/) |
 | [Movie Analytics Pipeline](https://github.com/dbechrakis/movie-analytics-data-pipeline) | Picking films by revenue makes the typical return look 78% better. TMDB API, PostgreSQL and tested dbt models. [See the gap](https://dbechrakis.github.io/movie-analytics-data-pipeline/) |
 | [E-commerce Funnel & Retention](https://github.com/dbechrakis/ecommerce-funnel-retention) | An online shop's purchase rate halved after 19 December, and 65% of the fall is one step. 4.3M events in BigQuery and dbt. [Explore the funnel](https://dbechrakis.github.io/ecommerce-funnel-retention/) |
-| [N-BEATS on M4](https://github.com/dbechrakis/m4-nbeats-forecasting) | When deep learning beats classic forecasting, on 5,000 series, with 95% prediction intervals |
+| [N-BEATS on M4](https://github.com/dbechrakis/m4-nbeats-forecasting) | When deep learning beats classic forecasting, on 53,000 series, with 95% prediction intervals |
 
 ## Toolkit
 
