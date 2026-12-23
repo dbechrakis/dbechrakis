@@ -38,6 +38,7 @@ I take a commercial question, answer it with data, and ship the answer as a test
 
 | Project | In one line |
 |---|---|
+| [Air Fare Elasticity](https://github.com/dbechrakis/air-fare-elasticity) | How many passengers a route loses when its fare goes up. When Spirit Airlines shut down, its routes got 10% dearer. Predictions for the next two quarters are already written. [See the evidence](https://dbechrakis.github.io/air-fare-elasticity/) |
 | [Uplift Analyzer](https://github.com/dbechrakis/uplift-analyzer) | Did the ad cause the visits? Incrementality on 13.98M users, with an LLM that explains but never computes |
 | [AAPL Forecasting](https://github.com/dbechrakis/aapl-forecasting-backtest) | No model beats the random walk on returns, but the size of the next move is forecastable |
 | [Superstore Profitability](https://github.com/dbechrakis/superstore-shipping-region-analysis) | Why one region earns half the margin of another, in SQL, Python and Power BI |
