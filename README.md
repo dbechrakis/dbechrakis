@@ -40,15 +40,13 @@ I take a commercial question, answer it with data, and ship the answer as a test
 |---|---|
 | [Air Fare Elasticity](https://github.com/dbechrakis/air-fare-elasticity) | How many passengers a route loses when its fare goes up. When Spirit Airlines shut down, its routes got 10% dearer. Predictions for the next two quarters are already written. [See the evidence](https://dbechrakis.github.io/air-fare-elasticity/) |
 | [Uplift Analyzer](https://github.com/dbechrakis/uplift-analyzer) | Did the ad cause the visits? Incrementality on 13.98M users, with an LLM that explains but never computes |
-| [AAPL Forecasting](https://github.com/dbechrakis/aapl-forecasting-backtest) | No model beats the random walk on returns, but the size of the next move is forecastable |
+| [E-commerce Funnel & Retention](https://github.com/dbechrakis/ecommerce-funnel-retention) | An online shop's purchase rate halved after 19 December, and 65% of the fall is one step. 4.3M events in BigQuery and dbt. [Explore the funnel](https://dbechrakis.github.io/ecommerce-funnel-retention/) |
+| [Forecasting Studies](https://github.com/dbechrakis/aapl-forecasting-backtest) | When is a complex model worth it? No model beats the random walk on stocks, but across 53,000 other series deep learning beats classic methods on hourly, weekly and monthly data. On daily data it loses |
 | [Superstore Profitability](https://github.com/dbechrakis/superstore-shipping-region-analysis) | Why one region earns half the margin of another, in SQL, Python and Power BI |
 | [Steam Review Intelligence](https://github.com/dbechrakis/steam-reviews-nlp-rag) | Semantic search and cited answers over 41,170 player reviews |
 | [whatchanged](https://github.com/dbechrakis/whatchanged) | A Python package that says which segment explains a change in a metric |
 | [A/B Test Auditor](https://github.com/dbechrakis/ab-test-auditor) | A skill for AI agents that checks an A/B test before anyone reads its result |
 | [AI Match Analyst](https://github.com/dbechrakis/match-analyst) | Football reports written by a local language model, with every number checked by code. [Try the check](https://dbechrakis.github.io/match-analyst/) |
-| [Movie Analytics Pipeline](https://github.com/dbechrakis/movie-analytics-data-pipeline) | Picking films by revenue makes the typical return look 78% better. TMDB API, PostgreSQL and tested dbt models. [See the gap](https://dbechrakis.github.io/movie-analytics-data-pipeline/) |
-| [E-commerce Funnel & Retention](https://github.com/dbechrakis/ecommerce-funnel-retention) | An online shop's purchase rate halved after 19 December, and 65% of the fall is one step. 4.3M events in BigQuery and dbt. [Explore the funnel](https://dbechrakis.github.io/ecommerce-funnel-retention/) |
-| [N-BEATS on M4](https://github.com/dbechrakis/m4-nbeats-forecasting) | When deep learning beats classic forecasting, on 53,000 series, with 95% prediction intervals |
 
 ## Toolkit
 
