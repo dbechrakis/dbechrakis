@@ -55,7 +55,7 @@ I take a commercial question, answer it with data, and put the answer on a page 
 
 ## More work
 
-- **[Forecasting Studies](https://github.com/dbechrakis/aapl-forecasting-backtest)**: when is a complex model worth it? Not on stocks. On 53,000 other series it wins on hourly, weekly and monthly data, and loses on daily.
+- **[Forecasting Studies](https://github.com/dbechrakis/forecasting-studies)**: when is a complex model worth it? Not on stocks. On 53,000 other series it wins on hourly, weekly and monthly data, and loses on daily.
 - **[Superstore Profitability](https://github.com/dbechrakis/superstore-shipping-region-analysis)**: why does one region earn half the margin of another? Deep discounts, not shipping. In SQL, Python and Power BI.
 - **[Steam Review Intelligence](https://github.com/dbechrakis/steam-reviews-nlp-rag)**: ask 41,170 player reviews a question and get an answer that cites them.
 - **[whatchanged](https://github.com/dbechrakis/whatchanged)**: a Python package that finds which segment moved a number, and says how sure it is.
