@@ -1,53 +1,72 @@
 ![Dimitris Bechrakis, Business Analytics & Pricing](assets/profile-banner.png)
 
-### Business Analyst · pricing, experimentation and machine learning in production
+**Business Analyst in Sales Ancillary at Etraveli Group.** BSc Statistics (AUEB), MSc Data Science in progress (ACG), Athens.
 
-Business Analyst in Sales Ancillary at **Etraveli Group** · BSc Statistics (AUEB) · MSc Data Science in progress (ACG) · Athens · [LinkedIn](https://www.linkedin.com/in/dimitrisbechrakis/) · [Email](mailto:bechrakisd@gmail.com)
+I take a commercial question, answer it with data, and put the answer on a page you can try. Each project also says what did not work.
 
-I take a commercial question, answer it with data, and ship the answer as a tested service, not a notebook. Each featured project runs live and reports what did not work next to what did.
-
-**How I use AI:** the ideas are mine. I am not a programmer, so AI helps me a lot with the implementation and the code.
+[LinkedIn](https://www.linkedin.com/in/dimitrisbechrakis/) · [Email](mailto:bechrakisd@gmail.com)
 
 ## Featured projects
 
-### ✈️ [Missed-Connection Protection Pricing](https://github.com/dbechrakis/missed-connection-pricing)
-
-[![Demo: chance of a missed connection, claim cost, price and the offer decision](https://raw.githubusercontent.com/dbechrakis/missed-connection-pricing/main/docs/portfolio-overview.jpg)](https://dbechrakis.github.io/missed-connection-pricing/)
-
-**What should a travel agency charge to protect a flight connection, and when should it refuse to sell?** Prices built from 8.1 million real US flights were tested on 37.1 million connections the model had never seen: for every 100 the agency planned to pay out in claims, it paid 93. Every prediction and its pass rule were written down before the result was read, and the failures are published too.
-
-[Live demo](https://dbechrakis.github.io/missed-connection-pricing/) · [Live API](https://missed-connection-api.orangepond-baf85580.germanywestcentral.azurecontainerapps.io/docs) · [Decision memo](https://github.com/dbechrakis/missed-connection-pricing/blob/main/docs/decision-memo.md)
-
-### 🏨 [Hotel Cancellation Risk](https://github.com/dbechrakis/hotel-booking-cancellation-ml)
-
-[![Demo page scoring a booking: 37% chance of cancelling, 7 of 20 doors lit](https://raw.githubusercontent.com/dbechrakis/hotel-booking-cancellation-ml/main/site/preview.png)](https://dbechrakis.github.io/hotel-booking-cancellation-ml/)
-
-**Which bookings should a hotel call before they cancel?** The review list catches 66% of cancellations on bookings the model never saw. Calibrated probabilities turn a score into a staffing plan. In a replay, the drift monitor raised its alarm months before the outcomes showed the lower recall, and the write-up says how much of that drift is only the dataset ending.
-
-[Try it](https://dbechrakis.github.io/hotel-booking-cancellation-ml/) · [Full app](https://dbechrakis-hotel-cancellation.streamlit.app/) (may need a minute to wake up) · [Live API](https://hotel-cancellation-api.orangepond-baf85580.germanywestcentral.azurecontainerapps.io/docs) · [Business analysis case](https://github.com/dbechrakis/hotel-booking-cancellation-ml/blob/main/docs/business-analysis-case.md)
-
-### ⛽ [Greek Fuel Price & Margin Monitor](https://github.com/dbechrakis/greek-fuel-price-monitor)
-
-[![Map of the 51 Greek prefectures coloured by the price of unleaded 95](https://raw.githubusercontent.com/dbechrakis/greek-fuel-price-monitor/main/docs/fuel-page.png)](https://dbechrakis.github.io/greek-fuel-price-monitor/)
-
-**Where in Greece do fuel retailers keep margins high?** Daily pump prices for every prefecture, rebuilt from the Ministry's PDF bulletins back to 2017, with a daily job that loads the new ones. It flags six prefecture and fuel pairs with persistently high margins and forecasts prices a week ahead.
-
-[Price map](https://dbechrakis.github.io/greek-fuel-price-monitor/) · [Live API](https://fuel-forecast-api.orangepond-baf85580.germanywestcentral.azurecontainerapps.io/health)
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://dbechrakis.github.io/missed-connection-pricing/"><img src="assets/missed.png" alt="The page: who pays when a connection is missed"></a>
+<h3><a href="https://github.com/dbechrakis/missed-connection-pricing">Missed-Connection Pricing</a></h3>
+<p><b>What should a travel agency charge to protect a flight connection, and when should it refuse to sell?</b><br>Prices fixed in advance were tested on 37.1 million unseen connections. For every $100 of claims planned, $93 was paid.</p>
+<p><a href="https://dbechrakis.github.io/missed-connection-pricing/">Try it</a> · <a href="https://github.com/dbechrakis/missed-connection-pricing/blob/main/docs/decision-memo.md">Decision memo</a> · <a href="https://github.com/dbechrakis/missed-connection-pricing">Code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://dbechrakis.github.io/hotel-booking-cancellation-ml/"><img src="assets/hotel.png" alt="The page: a booking with a 37% chance of cancelling"></a>
+<h3><a href="https://github.com/dbechrakis/hotel-booking-cancellation-ml">Hotel Cancellation Risk</a></h3>
+<p><b>Which bookings should a hotel call before they cancel?</b><br>A call list with 45% of the bookings catches 66% of the cancellations.</p>
+<p><a href="https://dbechrakis.github.io/hotel-booking-cancellation-ml/">Try it</a> · <a href="https://github.com/dbechrakis/hotel-booking-cancellation-ml/blob/main/docs/business-analysis-case.md">Business case</a> · <a href="https://github.com/dbechrakis/hotel-booking-cancellation-ml">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://dbechrakis.github.io/air-fare-elasticity/"><img src="assets/air.png" alt="The page: fares and passengers on the routes of Spirit Airlines"></a>
+<h3><a href="https://github.com/dbechrakis/air-fare-elasticity">Air Fare Elasticity</a></h3>
+<p><b>How many passengers does a route lose when its fare goes up?</b><br>When Spirit Airlines shut down, its routes got 10% dearer and lost 7% of their passengers.</p>
+<p><a href="https://dbechrakis.github.io/air-fare-elasticity/">Try it</a> · <a href="https://github.com/dbechrakis/air-fare-elasticity/blob/main/PREDICTIONS.md">Predictions</a> · <a href="https://github.com/dbechrakis/air-fare-elasticity">Code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://dbechrakis.github.io/uplift-analyzer/"><img src="assets/uplift.png" alt="The page: extra visits, but a quarter fewer than it seemed"></a>
+<h3><a href="https://github.com/dbechrakis/uplift-analyzer">Uplift Analyzer</a></h3>
+<p><b>Did the ad cause the visits, and is it worth the cost?</b><br>On 13.98 million users, the real effect was a quarter smaller than it seemed.</p>
+<p><a href="https://dbechrakis.github.io/uplift-analyzer/">Try it</a> · <a href="https://github.com/dbechrakis/uplift-analyzer/blob/main/docs/case-study-imperfect-randomization.md">Case study</a> · <a href="https://github.com/dbechrakis/uplift-analyzer">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://dbechrakis.github.io/ecommerce-funnel-retention/"><img src="assets/funnel.png" alt="The page: purchase rate before and after 19 December"></a>
+<h3><a href="https://github.com/dbechrakis/ecommerce-funnel-retention">E-commerce Funnel</a></h3>
+<p><b>Where does an online shop lose its buyers?</b><br>The purchase rate halved after 19 December, and 65% of the fall is one step: product to cart.</p>
+<p><a href="https://dbechrakis.github.io/ecommerce-funnel-retention/">Try it</a> · <a href="https://dbechrakis.github.io/ecommerce-funnel-retention/dbt/">dbt docs</a> · <a href="https://github.com/dbechrakis/ecommerce-funnel-retention">Code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://dbechrakis.github.io/greek-fuel-price-monitor/"><img src="assets/fuel.png" alt="The page: a map of Greek prefectures coloured by fuel price"></a>
+<h3><a href="https://github.com/dbechrakis/greek-fuel-price-monitor">Greek Fuel Prices</a></h3>
+<p><b>Where in Greece do fuel retailers keep margins high?</b><br>Prices for every prefecture since 2017, rebuilt from PDFs. Six cases stand out, from the Cyclades to Corfu.</p>
+<p><a href="https://dbechrakis.github.io/greek-fuel-price-monitor/">Try it</a> · <a href="https://github.com/dbechrakis/greek-fuel-price-monitor#what-it-found">Findings</a> · <a href="https://github.com/dbechrakis/greek-fuel-price-monitor">Code</a></p>
+</td>
+</tr>
+</table>
 
 ## More work
 
-| Project | In one line |
-|---|---|
-| [Air Fare Elasticity](https://github.com/dbechrakis/air-fare-elasticity) | How many passengers a route loses when its fare goes up. When Spirit Airlines shut down, its routes got 10% dearer. Predictions for the next two quarters are already written. [See the evidence](https://dbechrakis.github.io/air-fare-elasticity/) |
-| [Uplift Analyzer](https://github.com/dbechrakis/uplift-analyzer) | Did the ad cause the visits? Incrementality on 13.98M users, with an LLM that explains but never computes |
-| [E-commerce Funnel & Retention](https://github.com/dbechrakis/ecommerce-funnel-retention) | An online shop's purchase rate halved after 19 December, and 65% of the fall is one step. 4.3M events in BigQuery and dbt. [Explore the funnel](https://dbechrakis.github.io/ecommerce-funnel-retention/) |
-| [Forecasting Studies](https://github.com/dbechrakis/aapl-forecasting-backtest) | When is a complex model worth it? No model beats the random walk on stocks, but across 53,000 other series deep learning beats classic methods on hourly, weekly and monthly data. On daily data it loses |
-| [Superstore Profitability](https://github.com/dbechrakis/superstore-shipping-region-analysis) | Why one region earns half the margin of another, in SQL, Python and Power BI |
-| [Steam Review Intelligence](https://github.com/dbechrakis/steam-reviews-nlp-rag) | Semantic search and cited answers over 41,170 player reviews |
-| [whatchanged](https://github.com/dbechrakis/whatchanged) | A Python package that says which segment explains a change in a metric |
-| [A/B Test Auditor](https://github.com/dbechrakis/ab-test-auditor) | A skill for AI agents that checks an A/B test before anyone reads its result |
-| [AI Match Analyst](https://github.com/dbechrakis/match-analyst) | Football reports written by a local language model, with every number checked by code. [Try the check](https://dbechrakis.github.io/match-analyst/) |
+- **[Forecasting Studies](https://github.com/dbechrakis/aapl-forecasting-backtest)**: when is a complex model worth it? Not on stocks. On 53,000 other series it wins on hourly, weekly and monthly data, and loses on daily.
+- **[Superstore Profitability](https://github.com/dbechrakis/superstore-shipping-region-analysis)**: why does one region earn half the margin of another? Deep discounts, not shipping. In SQL, Python and Power BI.
+- **[Steam Review Intelligence](https://github.com/dbechrakis/steam-reviews-nlp-rag)**: ask 41,170 player reviews a question and get an answer that cites them.
+- **[whatchanged](https://github.com/dbechrakis/whatchanged)**: a Python package that finds which segment moved a number, and says how sure it is.
+- **[A/B Test Auditor](https://github.com/dbechrakis/ab-test-auditor)**: a free skill for AI agents that checks an A/B test before anyone reads its result.
+- **[AI Match Analyst](https://github.com/dbechrakis/match-analyst)**: football reports written by a language model, with every number checked by code. [Try to fool it](https://dbechrakis.github.io/match-analyst/).
 
 ## Toolkit
 
-**Analysis:** SQL, Python, pandas, Power BI · **At work:** Qlik Sense, Looker, Excel · **Statistics & ML:** experiment design, causal inference, forecasting, scikit-learn, PyTorch · **Production:** FastAPI, Docker, Azure, Databricks, MLflow, GitHub Actions, dbt, BigQuery
+- **At work:** Qlik Sense, Looker, Excel
+- **Analysis:** SQL, Python, pandas, Power BI, dbt, BigQuery
+- **Statistics and ML:** experiment design, causal inference, forecasting, scikit-learn, PyTorch
+- **Production:** FastAPI, Docker, Azure, Databricks, MLflow, GitHub Actions
+
+**How I use AI:** the ideas are mine. I am not a programmer, so AI helps me a lot with the implementation and the code.
