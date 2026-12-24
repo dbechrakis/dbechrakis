@@ -67,6 +67,6 @@ I take a commercial question, answer it with data, and put the answer on a page 
 - **At work:** Qlik Sense, Looker, Excel
 - **Analysis:** SQL, Python, pandas, Power BI, dbt, BigQuery
 - **Statistics and ML:** experiment design, causal inference, forecasting, scikit-learn, PyTorch
-- **Production:** FastAPI, Docker, Azure, Databricks, MLflow, GitHub Actions
+- **Production:** FastAPI, Docker, Azure, DuckDB, GitHub Actions
 
 **How I use AI:** the ideas are mine. I am not a programmer, so AI helps me a lot with the implementation and the code.
