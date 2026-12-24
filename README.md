@@ -42,7 +42,7 @@ I take a commercial question, answer it with data, and put the answer on a page 
 <a href="https://dbechrakis.github.io/ecommerce-funnel-retention/"><img src="assets/funnel.png" alt="The page: purchase rate before and after 19 December"></a>
 <h3><a href="https://github.com/dbechrakis/ecommerce-funnel-retention">E-commerce Funnel</a></h3>
 <p><b>Where does an online shop lose its buyers?</b><br>The purchase rate halved after 19 December, and 65% of the fall is one step: product to cart.</p>
-<p><a href="https://dbechrakis.github.io/ecommerce-funnel-retention/">Try it</a> · <a href="https://dbechrakis.github.io/ecommerce-funnel-retention/dbt/">dbt docs</a> · <a href="https://github.com/dbechrakis/ecommerce-funnel-retention">Code</a></p>
+<p><a href="https://dbechrakis.github.io/ecommerce-funnel-retention/">Try it</a> · <a href="https://dbechrakis.github.io/ecommerce-funnel-retention/dbt/">dbt docs</a> · <a href="https://datastudio.google.com/reporting/58253bc6-33f9-4881-b368-0d254b00c6e7">Looker Studio</a> · <a href="https://github.com/dbechrakis/ecommerce-funnel-retention">Code</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://dbechrakis.github.io/greek-fuel-price-monitor/"><img src="assets/fuel.png" alt="The page: a map of Greek prefectures coloured by fuel price"></a>
